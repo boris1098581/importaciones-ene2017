@@ -1,0 +1,10 @@
+# Ignorar carpetas de datos (pueden ser muy grandes)
+data/
+
+# Ignorar entornos virtuales de Conda
+anaconda3/
+
+# Ignorar archivos del sistema
+.DS_Store
+__pycache__/
+*.pyc

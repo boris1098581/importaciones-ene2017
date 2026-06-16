@@ -1,0 +1,10 @@
+name: comercio
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - pyspark=4.1.2
+  - delta-spark=2.4.0
+  - openpyxl=3.1.5
+  - ipykernel
+  - notebook
